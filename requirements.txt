@@ -1,0 +1,9 @@
+# Discord user-account API wrapper. It is imported as `discord` and accepts a
+# user token; the official `discord.py` package only supports bot tokens.
+discord.py-self>=2.1.0,<3.0.0
+
+# YAML configuration parsing.
+PyYAML>=6.0
+
+# Loading DISCORD_TOKEN / OWNER_ID from .env.
+python-dotenv>=1.0

@@ -1,0 +1,22 @@
+# Discord scheduled messaging configuration (example).
+# Copy this file to `config.yaml` and fill in your own values.
+#
+# Every top-level key is a server block name (choose any names you like; there
+# is no limit on the number of blocks). Each block runs on its own independent
+# timer. See README.md for the full reference.
+#
+# Required keys per block:
+#   server_id      Discord server (guild) ID as an unquoted integer
+#   channels       Non-empty list of channel IDs as unquoted integers
+#   message        Message text to send (1-2000 characters)
+#   loop           Interval in MINUTES as a positive number (decimals allowed)
+#   send_on_start  true  -> send immediately after startup/reload, then every `loop` minutes
+#                  false -> wait `loop` minutes first, then send every `loop` minutes
+
+server-1:
+  server_id: 123456789012345678
+  channels:
+    - 238000000000000000
+  message: "Your message here"
+  loop: 15
+  send_on_start: true

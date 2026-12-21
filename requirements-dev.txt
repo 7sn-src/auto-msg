@@ -1,0 +1,4 @@
+-r requirements.txt
+
+# Test runner.
+pytest>=8.0
